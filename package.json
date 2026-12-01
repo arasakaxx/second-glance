@@ -1,0 +1,23 @@
+{
+  "name": "second-glance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "lucide-static": "^1.84.0",
+    "punycode": "^2.3.1",
+    "tldts": "^7.6.4"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.0",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.65.1"
+  }
+}

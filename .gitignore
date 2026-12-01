@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+.venv/
+.data/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.qa-site-*/
+.qa/

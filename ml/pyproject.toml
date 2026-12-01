@@ -1,0 +1,11 @@
+[project]
+name = "second-glance-training"
+version = "1.0.0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy>=2,<3", "scikit-learn>=1.6,<1.9", "regex>=2024.11", "pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.uv]
+cache-dir = ".uv-cache"
