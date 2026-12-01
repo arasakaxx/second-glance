@@ -6,7 +6,7 @@ An English-language message checker and five-message scam-spotting drill. Paste 
 
 ![Mossparcel delivery-fee result with wording, links and requests shown separately](screenshots/result-desktop.png)
 
-[Watch the 45-second offline demo with English captions](demo/second-glance.mp4) · [Mobile result](screenshots/result-mobile.png) · [All six examples](screenshots/check-desktop.png) · [Practice on a phone](screenshots/drill-mobile.png)
+[Watch the 3-minute walkthrough with English captions](https://youtu.be/Mpb6ZMlJzks) · [45-second offline demo](demo/second-glance.mp4) · [Mobile result](screenshots/result-mobile.png) · [All six examples](screenshots/check-desktop.png) · [Practice on a phone](screenshots/drill-mobile.png)
 
 ## Run it
 
@@ -102,6 +102,6 @@ npm test
 
 Student author: [arasakaxx](https://github.com/arasakaxx).
 
-**AI disclosure.** The code in this repository was written by AI coding agents: OpenAI Codex implemented it, and Claude Code wrote the specification, reviewed each build in a real browser and sent back fixes over three rounds (the reviews are the reason the app has three signals instead of one). The author chose the problem, directed the work, tested the app and is responsible for this submission. The model itself is a classic one trained from scratch on the datasets credited above; no large language model runs inside the app.
+**AI disclosure.** The code in this repository was written by AI coding agents: OpenAI Codex implemented it, and Claude Code screened the problem, wrote the specification, reviewed each build in a real browser and sent back fixes over three rounds (the reviews are the reason the app has three signals instead of one). The author started the project, decided where it is published and entered, tested the app and is responsible for this submission. The model itself is a classic one trained from scratch on the datasets credited above; no large language model runs inside the app.
 
 Python, uv, scikit-learn, vanilla JavaScript, esbuild, tldts, Punycode.js, Lucide, Bricolage Grotesque and Atkinson Hyperlegible Next. Browser acceptance uses Playwright and axe-core.
