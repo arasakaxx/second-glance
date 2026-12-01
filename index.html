@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f8f5"><meta name="description" content="Check an English message for scam signals, inspect its links privately, and practise spotting red flags.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Second Glance — Message check</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAFk0lEQVR42u3dMY4sNRCAYR+FI3AMMiQkeOELuQAhIRkSZ0Ac4mVIpEgchIQUEdLSSKvV2+meco9dtns/6Q9HM2P7ryp3t9suf//zH3CaogtAIBAIBAKBAAKBQCAQCAQQCAQCgUAggEAgEAgEAgEEAoFAIBAIBAIIBAKBQCAQQCAQCAQCgQACgUAgEAgEEAgEAoFAIBAIIBAIBAKBQACBQCAQCAQCCAQCgUAgEEAgEAgEAoEAAoFAIBAIBAKtwE+//HqXT7//tUoTtr+61woC9TLmiy+/CvLNxx9m8+lmzPbH4q1YxacyszdVPb4n00CTtp9u0oSZTSpzpvcnO/1uQCfb36MJE5bpMpU6z8frcI16qDNPTp1XoN79nqDRBZqwpEBbPKX1e6c4Tsidd5khFQ0WaEi/tx2AIQHwOhLer0BV9nz73dc///hh498/v7/LH799vH0gcwBqA+D2D7e/uteK2we2xq7iUJm8bN282evuY5l6D0DcnmNpDmSKmzSqnJVp7dn67kSnvzUpMgYnHIrYk9mEUQ6VCe1p0u+1Y1Dl0EN7hjRhiEPZAj3sgrb9/llFaOLQQ3tO1Ny4Rg878MoCHXf9FmGd+j0exw/vrxzf7GmeeO5y3ITkOXWZxJ5+UVs7AAdV4Lj+JgRAMJtmOlRmmPokRG2VQyfqb6Y9kXKWNhkqw6c++fY8dOhuBB9k0Hx7Ig5dR6CDrs+sXFUOfRbBBxl0lD0Pa1lOISsDi9fYrn/oUCSDTt6EhEJWRqWfGbr+uAq8XJEdXHmNqr9BhxKSUBmVfibp+uMqcJx+xtbfYBj0TkJlSPrp1PW3J5EPH1jGI/hgOXanDPrySLi2CXth0DsJlSEXXzlZJH5bL3KHt3cG3bvJGf+hIZdjHQXai93m6ef4pk5wAKpWUDRPP8cGB39uLwl1Xb5YVk8/kYGPOFSVhJo/KI0sCJkzCZXk6XPb9BMc9WAExwVqGwMNrd1LQv2m0iW5frWN3aqlgM8/ru8RA/GFb5Ew2IuoflWsJF9/5aef+E8Hv3BUDAR/OvlarGROgEbF7pO93y8GapvwTB4l0FOx26qKjY2BSBW7gkB7E6Ahc8+ZBTrxHs/pr+00DSJQ3TRo4ASIQAsI9PBrxzbhXQvU/AY0gaoK8UoC3b2GJ9Dzk+hnBOp0JV8WvQSrfXoVn77MLFCwDzMvxBYWqLb3myS2/Pe8TsTA8gLllLDmjzLyBarNo8+E1kolLGcSXZWEWkk55GXT2jsIy0+icy7j4xFc5W6yQMEmVK1Ach+oZQRXdX3yjcSgQ7Xr1wjUbABq62byo4xIE06sflxeoLQLsb1Npc5tSzVWoLf7Yp3elsrT+GHkL0dMu7CwoGzwq+YTvtF25QVlOUtah9wUmDmPXmdJa86i+lG3JZeLgfUW1We+VZj/VGHaPHqd13oyXyzMf6Qwyc4QF3+xcKEkNMOrzSumn6ttrtA8/eRvrtA8/ay9uYLtXWzvYoMpG0zZ4s4WdzbZtMnmO91k0za/tvm10biNxh114KgDh604bOVdH7biuCfHPTlwzoFzjrx05KVDd2sXFzt017Hfjv127HeLAWhLk6iNZ9MejLVnvECjBmDr94Y5f/uqIZEwqmzNJVDk/kpbOq3Qu0ATFhYoJ44T+r23Rm1z56UEetGoxxgkh2ynJkylzqQCvR6D5xPS2HhtklO3b5inYK0k0GuTqgL61uNTBestrVbJdGv1/KOzgEB3fXrLhOn92Ke7LDcc6wkEAoFAAIFAIBAIBAKBAAKBQCAQCAQQCAQCgUAggEAgEAgEAgEEAoFAIBAIBAIIBAKBQCAQQCAQCAQCgQACgUAgEAgEEAgEAoFAIIBAIBAIBAKBQACBQCAQCAQCCAQCgUAgEEAgEAgEAoEAAoFAGM3/iUzLMXSE1gYAAAAASUVORK5CYII="><link rel="apple-touch-icon" href="./icon.png"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./style.css"><script src="./bundle.js" defer></script>
+</head><body><svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="icon-phone" viewBox="0 0 24 24">
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</symbol><symbol id="icon-calendar-days" viewBox="0 0 24 24">
+  <path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M8 13h.01" />
+  <path d="M12 13h.01" />
+  <path d="M16 13h.01" />
+  <path d="M8 17h.01" />
+  <path d="M12 17h.01" />
+  <path d="M16 17h.01" />
+</symbol><symbol id="icon-message-circle" viewBox="0 0 24 24">
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</symbol><symbol id="icon-package" viewBox="0 0 24 24">
+  <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
+  <path d="M12 22V12" />
+  <polyline points="3.29 7 12 12 20.71 7" />
+  <path d="m7.5 4.27 9 5.15" />
+</symbol><symbol id="icon-landmark" viewBox="0 0 24 24">
+  <path d="M10 18v-7" />
+  <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" />
+  <path d="M14 18v-7" />
+  <path d="M18 18v-7" />
+  <path d="M3 22h18" />
+  <path d="M6 18v-7" />
+</symbol><symbol id="icon-ticket" viewBox="0 0 24 24">
+  <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
+  <path d="M13 5v2" />
+  <path d="M13 17v2" />
+  <path d="M13 11v2" />
+</symbol><symbol id="icon-coffee" viewBox="0 0 24 24">
+  <path d="M10 2v2" />
+  <path d="M14 2v2" />
+  <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" />
+  <path d="M6 2v2" />
+</symbol><symbol id="icon-lock-keyhole" viewBox="0 0 24 24">
+  <circle cx="12" cy="16" r="1" />
+  <rect x="3" y="10" width="18" height="12" rx="2" />
+  <path d="M7 10V7a5 5 0 0 1 10 0v3" />
+</symbol><symbol id="icon-scan-text" viewBox="0 0 24 24">
+  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+  <path d="M7 8h8" />
+  <path d="M7 12h10" />
+  <path d="M7 16h6" />
+</symbol><symbol id="icon-chevron-right" viewBox="0 0 24 24">
+  <path d="m9 18 6-6-6-6" />
+</symbol><symbol id="icon-layers-2" viewBox="0 0 24 24">
+  <path d="M13 13.74a2 2 0 0 1-2 0L2.5 8.87a1 1 0 0 1 0-1.74L11 2.26a2 2 0 0 1 2 0l8.5 4.87a1 1 0 0 1 0 1.74z" />
+  <path d="m20 14.285 1.5.845a1 1 0 0 1 0 1.74L13 21.74a2 2 0 0 1-2 0l-8.5-4.87a1 1 0 0 1 0-1.74l1.5-.845" />
+</symbol><symbol id="icon-sun" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</symbol><symbol id="icon-moon" viewBox="0 0 24 24">
+  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="header-inner"><a href="#check" class="brand" aria-label="Second Glance home"><i class="brandmark" aria-hidden="true"><b></b><b></b></i>Second Glance</a>
+<nav aria-label="Main"><a href="#check">Check</a><a href="#drill">Drill</a><a href="#how">How it works</a></nav>
+<button id="theme" class="icon-button" aria-label="Switch theme"></button></div></header>
+<main id="main" tabindex="-1"><noscript>Enable JavaScript to run the private detector on your device.</noscript></main>
+<footer><span class="footer-brand">Second Glance</span><span id="offline-status" role="status">On-device message checks</span></footer>
+</body></html>
