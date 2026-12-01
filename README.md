@@ -1,6 +1,8 @@
 # Second Glance
 
-An English-language message checker and five-message scam-spotting drill for SLAY HACKS 2026. Paste a text, chat or short email to see what deserves a second look before replying. The app runs on the device and works offline after first load.
+An English-language message checker and five-message scam-spotting drill. Paste a text, chat or short email to see what deserves a second look before replying. The app runs on the device and works offline after first load.
+
+**Try it: https://arasakaxx.github.io/second-glance/**
 
 ![Mossparcel delivery-fee result with wording, links and requests shown separately](screenshots/result-desktop.png)
 
